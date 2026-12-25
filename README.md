@@ -64,6 +64,7 @@ Plugin Name | Category 1 | Category 2 | Category 3 | 2.10 | 2.99+ | 3.0+ | Legen
 | [**Segment Anything (Meta SAM)**](https://github.com/Shriinivas/gimpsegany)             | Integrates Meta’s Segment Anything for advanced object isolation and smart masking.                        | –    | –     | ✅   | 🧠 ⚙️ 🏗️ 🚩 | [INFO](https://github.com/facebookresearch/sam2?tab=readme-ov-file)                                                                            |
 | [**Tritonhawk-Plus**](https://github.com/TigersEyeJadeSwiftwing/Tritonhawk-Plus)        | Plugin designed for high-precision scientific or mathematical image analysis.                              | –    | –     | ✅   | ⚙️ 🏗️ 🚩    | –                                                                                                                                              |
 | [**GIMP Stable Diffusion (BinaryMalice)**](https://github.com/BinaryMalice/gimp-stable-diffusion) | AI image generation plugin for Stable Diffusion, with text-to-image, image-to-image, and inpainting, powered by Stable Horde. | –    | ✅     | ✅   | 🧠 🐍 🏗️ 🚩 | –                                                                                                                                              |
+| [**IOPaint Bridge**](https://github.com/black-taniguchi/gimp-iopaint-bridge) | Thin-client plug-in that erases the selection with a local IOPaint server (LaMa inpainting) and returns the result as a new layer; server start command is configurable. | – | – | ✅ | 🧠 🐍 ⚙️ 🚩 | – |
 
 ---
 
@@ -92,6 +93,8 @@ Plugin Name | Category 1 | Category 2 | Category 3 | 2.10 | 2.99+ | 3.0+ | Legen
 | [**GEGL Effects**](https://github.com/linuxbeaver)                                | Built-in framework supporting modern text, lighting, and non-destructive effects.   | ✅    | ✅     | ✅   | ⚙️ 🏗️ ⭐    | –                                                                                                                                            |
 | [**GEGL Old Photo Effect**](https://github.com/LinuxBeaver/GEGL---Old-Photo-Effect---Make-your-photos-have-early-21st-century-aesthetics) | A GEGL filter applying an early 21st-century old photo aesthetic. | ✅    | ✅     | ✅   | ⚙️ 🏗️ 🚩    | –                                                                                                                                              |
 | [**GIMP Instagram Filters**](https://github.com/fberbert/gimp-instagram-filters)  | Collection of Python plugins replicating popular Instagram-like filters. | ✅    | –     | –   | 🐍 💾 🚩     | –                                                                                                                                              |
+| [**gmic-aew**](https://github.com/dtschump/gmic-aew) | Community-submitted GIMP plugin. | – | – | – | ⚙️ | – |
+| [**GEGL-Action-Lines**](https://github.com/LinuxBeaver/GEGL-Action-Lines) | Community-submitted GIMP plugin. | – | – | ✅ | 🚩 | – |
 
 ---
 
@@ -106,6 +109,10 @@ Plugin Name | Category 1 | Category 2 | Category 3 | 2.10 | 2.99+ | 3.0+ | Legen
 | [**Watermark**](https://gimpchat.com/viewtopic.php?f=9&t=21349)                                              | Batch watermarking tool for text or image overlays with adjustable opacity/size/position. | ✅    | –     | ✅   | ⚙️ 🚩    | –                                                                |
 | [**CYAN**](https://cyan.graphics/)                                                                           | Adds CMYK workflow support to GIMP for professional print work.                           | ✅    | –     | –   | ⚙️ 🚩    | [INFO](https://www.gimp-forum.net/Thread-cyan-for-prepress-work) |
 | [**Pixel Image Import**](https://github.com/blovett80/pixel-creative-plugins/tree/main/raster) | Imports a finished PixelDojo or PixelRouter image as a new layer from its URL. | – | – | Preview | 🐍 🚩 | [INFO](https://github.com/blovett80/pixel-creative-plugins/blob/main/raster/README.md#gimp-3) |
+| [**SLOS-GIMPainter**](https://github.com/SLOS/SLOS-GIMPainter) | Community-submitted GIMP plugin. | – | – | – | 🚩 | – |
+| [**gimp-plugin-refocus**](https://github.com/seebk/gimp-plugin-refocus) | Community-submitted GIMP plugin. | – | – | – | 🚩 | – |
+| [**LinuxBeaver**](https://github.com/LinuxBeaver/LinuxBeaver/releases/tag/Gimp_GEGL_Plugins_download_page) | Community-submitted GIMP plugin. | – | – | ✅ | 🚩 | – |
+| [**gimp3-quick-guides**](https://github.com/lsh123/gimp3-quick-guides) | Python-based quick guides plug-in for GIMP 3. | – | – | ✅ | 🐍 🏗️ 🚩 | – |
 
 ---
 
@@ -126,6 +133,9 @@ Plugin Name | Category 1 | Category 2 | Category 3 | 2.10 | 2.99+ | 3.0+ | Legen
 | **GIMPHelp.org Script Bundle**      (PROBABLY HACKED)                              | Community-maintained bundle of Script-Fu scripts for tasks like edge fading, framing, and utility functions. | ✅    | –     | –   | 📦 🚩  | [INFO](https://www.gimphelp.org/)                                                 |
 | [**Wavelet Decompose**](https://pixls.us/articles/skin-retouching-with-wavelet-decompose/) | Script-Fu version for multi-scale skin retouching; menu under **Image → Wavelet Decompose**.                 | ✅    | –     | –   | 💾 ⭐   | [Docs](https://pixls.us/articles/skin-retouching-with-wavelet-decompose/) INFO: SCROLL TO THE BOTTOM |
 | [**Ofnuts' GIMP Tools**](https://sourceforge.net/projects/ofnuts-gimp-tools/)             | Comprehensive collection of Script-Fu and Python-Fu tools and filters by Ofnuts. | ✅    | –     | –   | 📦 🐍 💾 | –                                                                         |
+| [**script-fu**](https://script-fu.github.io/) | Community-submitted GIMP plugin. | – | – | ✅ | 📦 | – |
+| [**GIMP Python Plugins**](https://gitlab.gnome.org/GNOME/gimp/-/tree/master/plug-ins/python) | Direct link to the Python plugins within the official GIMP source code repository, offering numerous useful example scripts that provide insight into plugin structure and possibilities, and actively maintained as part of core GIMP development. | – | ✅ | ✅ | 🐍 🏗️ 📦 | – |
+| [**GIMP Script-Fu Plugins**](https://gitlab.gnome.org/GNOME/gimp/-/tree/master/plug-ins/script-fu) | The Script-Fu plugins section of the official GIMP source code containing a variety of Scheme-based scripts, actively maintained as part of GIMP's core. | – | ✅ | ✅ | 🏗️ 📦 | – |
 
 ---
 
