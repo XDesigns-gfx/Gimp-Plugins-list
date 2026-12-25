@@ -105,6 +105,7 @@ Plugin Name | Category 1 | Category 2 | Category 3 | 2.10 | 2.99+ | 3.0+ | Legen
 | [**bsz-gimp-plugins**](https://github.com/Beinsezii/bsz-gimp-plugins)                                        | Collection of small utilities and workflow enhancements.                                  | –    | ✅     | –   | 🚩       | –                                                                |
 | [**Watermark**](https://gimpchat.com/viewtopic.php?f=9&t=21349)                                              | Batch watermarking tool for text or image overlays with adjustable opacity/size/position. | ✅    | –     | ✅   | ⚙️ 🚩    | –                                                                |
 | [**CYAN**](https://cyan.graphics/)                                                                           | Adds CMYK workflow support to GIMP for professional print work.                           | ✅    | –     | –   | ⚙️ 🚩    | [INFO](https://www.gimp-forum.net/Thread-cyan-for-prepress-work) |
+| [**Pixel Image Import**](https://github.com/blovett80/pixel-creative-plugins/tree/main/raster) | Imports a finished PixelDojo or PixelRouter image as a new layer from its URL. | – | – | Preview | 🐍 🚩 | [INFO](https://github.com/blovett80/pixel-creative-plugins/blob/main/raster/README.md#gimp-3) |
 
 ---
 
